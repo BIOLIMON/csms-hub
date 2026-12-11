@@ -1,0 +1,9 @@
+.csms.local
+*.local
+build/
+__pycache__/
+.DS_Store
+*.log
+*.kicad_prl
+fp-info-cache
+*-backups/

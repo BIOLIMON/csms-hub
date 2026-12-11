@@ -1,0 +1,10 @@
+Logos y marcas de Phytolearning / Plant Genome Regulation Lab (PGR Lab).
+
+Todos los derechos reservados. Estos archivos NO están cubiertos por las
+licencias libres de este repositorio (CERN-OHL-S-2.0, GPL-3.0-or-later,
+CC-BY-SA-4.0). Se incluyen solo para reproducir la caja del CSMS Hub del
+PGR Lab tal como fue diseñada.
+
+Quien fabrique, modifique o distribuya una versión derivada debe quitar o
+reemplazar estos logos (en caja_hub.scad: logos_on = false o otros SVG),
+salvo autorización escrita del PGR Lab.
